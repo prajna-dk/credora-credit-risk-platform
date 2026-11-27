@@ -1,0 +1,19 @@
+# Core
+pandas>=2.0
+numpy>=1.24
+scikit-learn>=1.3
+xgboost>=2.0
+joblib>=1.3
+# Explainability & visualisation
+shap>=0.44
+matplotlib>=3.7
+seaborn>=0.13
+plotly>=5.18
+# Dashboard
+streamlit>=1.50
+# Notebooks
+jupyter>=1.0
+# Optional: only needed for src.data_load --postgres (psql CLI is used, so this is for ad-hoc DB work)
+psycopg2-binary>=2.9
+# Tests
+pytest>=7.4

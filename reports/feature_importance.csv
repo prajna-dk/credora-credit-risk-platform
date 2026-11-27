@@ -1,0 +1,53 @@
+feature,importance
+debt_to_income_ratio,0.4693468572393201
+credit_score,0.2815709481911102
+employment_type_Self-Employed,0.1734246971821367
+num_late_payments_30d,0.17241976224368538
+employment_type_Salaried,0.1650450666735488
+requested_amount,0.1497159993399345
+applicant_monthly_income,0.12402820177481305
+annual_income,0.1238431587829068
+num_credit_inquiries_6m,0.11526237016088392
+education_Post Graduate,0.1118815116963328
+loan_term_months,0.10722615671642206
+education_Graduate,0.10661890475422436
+loan_type_Auto,0.10176397233669454
+loan_type_Education,0.09600526209190391
+total_outstanding_debt,0.09426673847544956
+interest_rate,0.09014161604005624
+loan_to_income,0.08407506887709607
+num_defaults_prior,0.08306194862639685
+residence_type_Family Owned,0.078116173338837
+txn_outflow,0.0663397091084355
+num_open_accounts,0.06435723635446051
+collateral_flag,0.04714232051208561
+txn_count,0.04574855419787816
+loan_type_Personal,0.045327056937189476
+years_at_residence,0.04497817307149336
+residence_type_Rented,0.04301546138463087
+txn_inflow_outflow_ratio,0.0422627605920108
+dependents,0.04073953587651772
+age,0.03681476887750914
+txn_inflow,0.035460431685090624
+education_Diploma,0.03511181793676045
+tenure_years,0.03168119618610424
+txn_emi_outflow,0.02825018532043199
+bankruptcies,0.02771048746779303
+education_High School,0.02325541404509239
+residence_type_Mortgaged,0.022005433365896224
+credit_utilization_ratio,0.02155159154782878
+debt_to_limit,0.021245378939088906
+oldest_account_age_months,0.01971093067595689
+total_credit_limit,0.018865794747279566
+loan_type_Gold,0.018707024178688997
+num_late_payments_90d,0.01833405639285942
+employment_type_Unemployed,0.015059196723733074
+residence_type_Owned,0.013286306489937281
+loan_type_Home,0.012116644063089124
+existing_emi,0.011308439920255726
+employment_type_Business Owner,0.01001007811527257
+loan_type_Business,0.008935706352248128
+education_Professional Degree,0.006784824851187016
+txn_net_cashflow,0.005554560959394915
+txn_avg_balance,0.004460183513432548
+employment_type_Retired,0.003521539801754618
