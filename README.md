@@ -193,7 +193,7 @@ The CSVs describe a **fictional lender and appear to be synthetic**; any names, 
 
 ## License
 
-[MIT](LICENSE) © 2026 — add your name in `LICENSE`.
+[MIT](LICENSE) © 2026.
 
 ---
 <sub>Built from the Credora Finance PRD (`documentation/PRD.docx`) — project code CRDA-RISK-2024.</sub>
